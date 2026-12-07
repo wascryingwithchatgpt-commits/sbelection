@@ -1,7 +1,7 @@
 {
   "_meta": {
     "currentMayor": "Finnegan",
-    "lastCheckedAt": "2026-12-07T02:16:04.354Z"
+    "lastCheckedAt": "2026-12-07T11:54:21.544Z"
   },
   "Aatrox": {
     "perks": [
@@ -11,8 +11,8 @@
         "minister": true
       }
     ],
-    "lastSeenYear": 529,
-    "updatedAt": "2026-12-05T22:28:50.651Z",
+    "lastSeenYear": 530,
+    "updatedAt": "2026-12-07T11:54:21.544Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-20T18:59:35.756Z",
     "lastMayorEndedAt": "2026-11-25T21:41:43.336Z"
@@ -39,28 +39,13 @@
   "Diana": {
     "perks": [
       {
-        "name": "Huntress' Intuition",
-        "description": "Gain +10 Tracking.",
-        "minister": false
-      },
-      {
         "name": "Mythological Ritual",
         "description": "Minister Diana will sell the Griffin Pet, which lets you find Mythological Creatures and tons of unique items.",
-        "minister": false
-      },
-      {
-        "name": "Pet XP Buff",
-        "description": "Gain 35% more pet XP.",
-        "minister": false
-      },
-      {
-        "name": "Sharing is Caring",
-        "description": "Unlocks 2 more Exp Share slots in your pets menu and increases the Exp Share rate by +10%!",
         "minister": true
       }
     ],
-    "lastSeenYear": 528,
-    "updatedAt": "2026-11-30T23:09:53.409Z",
+    "lastSeenYear": 530,
+    "updatedAt": "2026-12-07T11:54:21.544Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-01T11:49:53.278Z",
     "lastMayorEndedAt": "2026-12-06T03:26:10.081Z"
@@ -73,8 +58,8 @@
         "minister": true
       }
     ],
-    "lastSeenYear": 529,
-    "updatedAt": "2026-12-05T22:28:50.651Z",
+    "lastSeenYear": 530,
+    "updatedAt": "2026-12-07T11:54:21.544Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-25T21:41:43.336Z",
     "lastMayorEndedAt": "2026-12-01T11:49:53.278Z"
@@ -127,11 +112,16 @@
       {
         "name": "Fishing Festival",
         "description": "Start a special fishing event the first 3 days of each month!",
+        "minister": false
+      },
+      {
+        "name": "Double Trouble",
+        "description": "For every 1 Sea Creature Chance, gain +0.1 Double Hook Chance.",
         "minister": true
       }
     ],
-    "lastSeenYear": 529,
-    "updatedAt": "2026-12-05T22:28:50.651Z",
+    "lastSeenYear": 530,
+    "updatedAt": "2026-12-07T11:54:21.544Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-15T15:22:43.337Z",
     "lastMayorEndedAt": "2026-11-20T18:59:35.756Z"
@@ -141,16 +131,16 @@
       {
         "name": "Marauder",
         "description": "Dungeon reward chests are 20% cheaper.",
-        "minister": false
+        "minister": true
       },
       {
         "name": "EZPZ",
         "description": "Gain 10 bonus score on dungeon runs.",
-        "minister": true
+        "minister": false
       }
     ],
-    "lastSeenYear": 527,
-    "updatedAt": "2026-11-25T12:10:19.611Z",
+    "lastSeenYear": 530,
+    "updatedAt": "2026-12-07T11:54:21.544Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-05T03:32:28.435Z",
     "lastMayorEndedAt": "2026-11-10T10:47:27.915Z"
