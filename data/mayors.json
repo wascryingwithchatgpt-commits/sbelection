@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "currentMayor": "Finnegan",
-    "lastCheckedAt": "2026-12-11T04:35:31.927Z"
+    "currentMayor": "Marina",
+    "lastCheckedAt": "2026-12-11T21:27:09.551Z"
   },
   "Aatrox": {
     "perks": [
@@ -89,9 +89,9 @@
     ],
     "lastSeenYear": 529,
     "updatedAt": "2026-12-05T22:28:50.651Z",
-    "isCurrentMayor": true,
+    "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-06T03:26:10.081Z",
-    "lastMayorEndedAt": null
+    "lastMayorEndedAt": "2026-12-11T21:27:09.551Z"
   },
   "Foxy": {
     "perks": [
@@ -122,9 +122,9 @@
     ],
     "lastSeenYear": 530,
     "updatedAt": "2026-12-11T04:35:31.927Z",
-    "isCurrentMayor": false,
-    "lastBecameMayorAt": "2026-11-15T15:22:43.337Z",
-    "lastMayorEndedAt": "2026-11-20T18:59:35.756Z"
+    "isCurrentMayor": true,
+    "lastBecameMayorAt": "2026-12-11T21:27:09.551Z",
+    "lastMayorEndedAt": null
   },
   "Paul": {
     "perks": [
