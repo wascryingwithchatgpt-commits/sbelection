@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "currentMayor": "Paul",
-    "lastCheckedAt": "2026-12-26T17:30:05.461Z"
+    "currentMayor": "Aatrox",
+    "lastCheckedAt": "2026-12-26T21:02:49.946Z"
   },
   "Aatrox": {
     "perks": [
@@ -18,9 +18,9 @@
     ],
     "lastSeenYear": 533,
     "updatedAt": "2026-12-26T17:30:05.461Z",
-    "isCurrentMayor": false,
-    "lastBecameMayorAt": "2026-11-20T18:59:35.756Z",
-    "lastMayorEndedAt": "2026-11-25T21:41:43.336Z"
+    "isCurrentMayor": true,
+    "lastBecameMayorAt": "2026-12-26T21:02:49.946Z",
+    "lastMayorEndedAt": null
   },
   "Cole": {
     "perks": [
@@ -131,9 +131,9 @@
     ],
     "lastSeenYear": 532,
     "updatedAt": "2026-12-21T08:53:06.327Z",
-    "isCurrentMayor": true,
+    "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-21T18:38:28.287Z",
-    "lastMayorEndedAt": null
+    "lastMayorEndedAt": "2026-12-26T21:02:49.946Z"
   },
   "Derpy": {
     "perks": [],
