@@ -1,7 +1,7 @@
 {
   "_meta": {
     "currentMayor": "Aatrox",
-    "lastCheckedAt": "2026-12-27T22:46:50.871Z"
+    "lastCheckedAt": "2026-12-28T02:40:28.037Z"
   },
   "Aatrox": {
     "perks": [
@@ -30,8 +30,8 @@
         "minister": true
       }
     ],
-    "lastSeenYear": 533,
-    "updatedAt": "2026-12-26T17:30:05.461Z",
+    "lastSeenYear": 534,
+    "updatedAt": "2026-12-28T02:40:28.037Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-16T20:17:08.462Z",
     "lastMayorEndedAt": "2026-12-21T18:38:28.287Z"
@@ -55,16 +55,21 @@
       {
         "name": "Shopping Spree",
         "description": "Increase daily NPC buy limits by 10x.",
-        "minister": true
+        "minister": false
       },
       {
         "name": "Stock Exchange",
         "description": "Participate in the Stonks Auction for a chance to win Stock of Stonks! Trade them for extravagant items at the Trade Center.",
+        "minister": true
+      },
+      {
+        "name": "Long Term Investment",
+        "description": "The elected minister will appear as a candidate with all of their perks in the next election cycle.",
         "minister": false
       }
     ],
-    "lastSeenYear": 532,
-    "updatedAt": "2026-12-21T08:53:06.327Z",
+    "lastSeenYear": 534,
+    "updatedAt": "2026-12-28T02:40:28.037Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-25T21:41:43.336Z",
     "lastMayorEndedAt": "2026-12-01T11:49:53.278Z"
@@ -86,13 +91,18 @@
   "Foxy": {
     "perks": [
       {
+        "name": "Sweet Benevolence",
+        "description": "Earn +30% more Candy, Gifts and Chocolate from duplicate rabbits during their respective events.",
+        "minister": false
+      },
+      {
         "name": "A Time for Giving",
         "description": "Spawn Party Chests by killing mobs during the Spooky Festival and collect Party Gifts from Jerry's Workshop.",
         "minister": true
       }
     ],
-    "lastSeenYear": 533,
-    "updatedAt": "2026-12-26T17:30:05.461Z",
+    "lastSeenYear": 534,
+    "updatedAt": "2026-12-28T02:40:28.037Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-11-10T10:47:27.915Z",
     "lastMayorEndedAt": "2026-11-15T15:22:43.337Z"
@@ -105,8 +115,8 @@
         "minister": true
       }
     ],
-    "lastSeenYear": 533,
-    "updatedAt": "2026-12-26T17:30:05.461Z",
+    "lastSeenYear": 534,
+    "updatedAt": "2026-12-28T02:40:28.037Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-11T21:27:09.551Z",
     "lastMayorEndedAt": "2026-12-16T20:17:08.462Z"
@@ -114,23 +124,13 @@
   "Paul": {
     "perks": [
       {
-        "name": "Marauder",
-        "description": "Dungeon reward chests are 20% cheaper.",
-        "minister": true
-      },
-      {
         "name": "EZPZ",
         "description": "Gain 10 bonus score on dungeon runs.",
-        "minister": false
-      },
-      {
-        "name": "Benediction",
-        "description": "Blessings are 25% stronger.",
-        "minister": false
+        "minister": true
       }
     ],
-    "lastSeenYear": 532,
-    "updatedAt": "2026-12-21T08:53:06.327Z",
+    "lastSeenYear": 534,
+    "updatedAt": "2026-12-28T02:40:28.037Z",
     "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-21T18:38:28.287Z",
     "lastMayorEndedAt": "2026-12-26T21:02:49.946Z"
