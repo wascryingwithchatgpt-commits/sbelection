@@ -1,7 +1,7 @@
 {
   "_meta": {
-    "currentMayor": "Aatrox",
-    "lastCheckedAt": "2026-12-31T22:40:17.988Z"
+    "currentMayor": "Diaz",
+    "lastCheckedAt": "2027-01-01T03:16:19.988Z"
   },
   "Aatrox": {
     "perks": [
@@ -18,9 +18,9 @@
     ],
     "lastSeenYear": 533,
     "updatedAt": "2026-12-26T17:30:05.461Z",
-    "isCurrentMayor": true,
+    "isCurrentMayor": false,
     "lastBecameMayorAt": "2026-12-26T21:02:49.946Z",
-    "lastMayorEndedAt": null
+    "lastMayorEndedAt": "2027-01-01T03:16:19.988Z"
   },
   "Cole": {
     "perks": [
@@ -70,9 +70,9 @@
     ],
     "lastSeenYear": 534,
     "updatedAt": "2026-12-31T22:40:17.988Z",
-    "isCurrentMayor": false,
-    "lastBecameMayorAt": "2026-11-25T21:41:43.336Z",
-    "lastMayorEndedAt": "2026-12-01T11:49:53.278Z"
+    "isCurrentMayor": true,
+    "lastBecameMayorAt": "2027-01-01T03:16:19.988Z",
+    "lastMayorEndedAt": null
   },
   "Finnegan": {
     "perks": [
